@@ -1,0 +1,173 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.outline.mobilewrapper"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- VPN Permission - Required for VpnService -->
+12    <uses-permission android:name="android.permission.BIND_VPN_SERVICE" />
+12-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:6:5-75
+12-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:6:22-72
+13
+14    <!-- Internet Permission - Required for VPN connections -->
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:9:5-67
+15-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:9:22-64
+16
+17    <!-- Network State Permission - Optional, for checking connectivity -->
+18    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+18-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:12:5-79
+18-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:12:22-76
+19
+20    <permission
+20-->[androidx.core:core:1.12.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/a41b3d02475587b9407fb234d14f3fa6/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+21        android:name="com.outline.mobilewrapper.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.12.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/a41b3d02475587b9407fb234d14f3fa6/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.12.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/a41b3d02475587b9407fb234d14f3fa6/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.outline.mobilewrapper.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.12.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/a41b3d02475587b9407fb234d14f3fa6/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.12.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/a41b3d02475587b9407fb234d14f3fa6/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:14:5-51:19
+27        android:allowBackup="true"
+27-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:15:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.12.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/a41b3d02475587b9407fb234d14f3fa6/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="false"
+31        android:label="@string/app_name"
+31-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:16:9-41
+32        android:supportsRtl="true"
+32-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:17:9-35
+33        android:theme="@style/Theme.OutlineMobileWrapper" >
+33-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:18:9-58
+34        <activity
+34-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:21:9-28:20
+35            android:name="com.outline.mobilewrapper.MainActivity"
+35-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:22:13-41
+36            android:exported="true" >
+36-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:23:13-36
+37            <intent-filter>
+37-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:24:13-27:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:25:17-69
+38-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:25:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:26:17-77
+40-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:26:27-74
+41            </intent-filter>
+42        </activity>
+43
+44        <service
+44-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:30:9-37:19
+45            android:name="com.outline.mobilewrapper.OutlineVpnService"
+45-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:31:13-46
+46            android:exported="true"
+46-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:33:13-36
+47            android:permission="android.permission.BIND_VPN_SERVICE" >
+47-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:32:13-69
+48            <intent-filter>
+48-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:34:13-36:29
+49                <action android:name="android.net.VpnService" />
+49-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:35:17-65
+49-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:35:25-62
+50            </intent-filter>
+51        </service>
+52
+53        <!-- Quick Settings Tile Service -->
+54        <service
+54-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:40:9-49:19
+55            android:name="com.outline.mobilewrapper.VpnTileService"
+55-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:41:13-43
+56            android:exported="true"
+56-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:45:13-36
+57            android:icon="@android:drawable/ic_menu_view"
+57-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:43:13-58
+58            android:label="Outline VPN"
+58-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:42:13-40
+59            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" >
+59-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:44:13-77
+60            <intent-filter>
+60-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:46:13-48:29
+61                <action android:name="android.service.quicksettings.QS_TILE" />
+61-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:47:17-80
+61-->/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/src/main/AndroidManifest.xml:47:25-77
+62            </intent-filter>
+63        </service>
+64
+65        <provider
+65-->[androidx.emoji2:emoji2:1.2.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/6a7b5ba40fc979e5ac82898b36faf1be/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+66            android:name="androidx.startup.InitializationProvider"
+66-->[androidx.emoji2:emoji2:1.2.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/6a7b5ba40fc979e5ac82898b36faf1be/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+67            android:authorities="com.outline.mobilewrapper.androidx-startup"
+67-->[androidx.emoji2:emoji2:1.2.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/6a7b5ba40fc979e5ac82898b36faf1be/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+68            android:exported="false" >
+68-->[androidx.emoji2:emoji2:1.2.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/6a7b5ba40fc979e5ac82898b36faf1be/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+69            <meta-data
+69-->[androidx.emoji2:emoji2:1.2.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/6a7b5ba40fc979e5ac82898b36faf1be/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+70-->[androidx.emoji2:emoji2:1.2.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/6a7b5ba40fc979e5ac82898b36faf1be/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+71                android:value="androidx.startup" />
+71-->[androidx.emoji2:emoji2:1.2.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/6a7b5ba40fc979e5ac82898b36faf1be/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+72            <meta-data
+72-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/a021adae4ab5f16587a558353c2de4ee/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+73                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+73-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/a021adae4ab5f16587a558353c2de4ee/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+74                android:value="androidx.startup" />
+74-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/a021adae4ab5f16587a558353c2de4ee/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+75            <meta-data
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+76                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+77                android:value="androidx.startup" />
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+78        </provider>
+79
+80        <receiver
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+81            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+82            android:directBootAware="false"
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+83            android:enabled="true"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+84            android:exported="true"
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+85            android:permission="android.permission.DUMP" >
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+86            <intent-filter>
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+87                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+88            </intent-filter>
+89            <intent-filter>
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+90                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+91            </intent-filter>
+92            <intent-filter>
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+93                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+94            </intent-filter>
+95            <intent-filter>
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+96                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/ersinberkealemdaroglu/.gradle/caches/8.10/transforms/ef5138a7d7c18c47e02bad8bb92d9f0e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+97            </intent-filter>
+98        </receiver>
+99    </application>
+100
+101</manifest>

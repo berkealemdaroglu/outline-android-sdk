@@ -1,0 +1,10 @@
+#Sat Nov 29 20:33:59 GMT+03:00 2025
+base.0=/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
+base.1=/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+base.2=/Users/ersinberkealemdaroglu/vpn-dark-master/samples/android/app/build/intermediates/dex/debug/mergeProjectDexDebug/1/classes.dex
+path.0=classes.dex
+path.1=0/classes.dex
+path.2=1/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
+renamed.2=classes3.dex
