@@ -99,12 +99,8 @@ class MainActivity : AppCompatActivity() {
         disconnectButton = findViewById(R.id.disconnectButton)
         statusTextView = findViewById(R.id.statusTextView)
         
-        // Set default access key
-        val defaultAccessKey = "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwb2hqMzI0elEzSGNaNDBPbERTRElQ@188.245.223.187:47849/?outline=1"
-        accessKeyEditText.setText(defaultAccessKey)
-        
-        // Save access key for Quick Settings Tile
-        saveAccessKeyForTile(defaultAccessKey)
+        // Access key will be entered by user
+        // No default key for security reasons
         
         disconnectButton.isEnabled = false
         

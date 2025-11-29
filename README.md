@@ -107,7 +107,7 @@ val callback = object : ConnectionCallback {
 }
 
 // VPN'i başlat
-val accessKey = "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwb2hqMzI0elEzSGNaNDBPbERTRElQ@188.245.223.187:47849/?outline=1"
+val accessKey = "ss://your-access-key@your-vpn-server-address:port/?outline=1"
 Mobilewrapper.startVpn(accessKey, callback)
 
 // VPN durumunu kontrol et
